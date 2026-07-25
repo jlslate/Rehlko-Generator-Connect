@@ -1,0 +1,27 @@
+{
+  "packageName": "Rehlko Generator Connect",
+  "author": "jlslate",
+  "minimumHEVersion": "2.3.4",
+  "version": "1.0.0",
+  "dateReleased": "2026-07-24",
+  "releaseNotes": "Initial release: Okta OAuth2 login to Kohler Energy Management, generator discovery, and read-only status/telemetry polling.",
+  "documentationLink": "https://github.com/jlslate/Rehlko-Generator-Connect",
+  "apps": [
+    {
+      "id": "DF302A34-290A-483B-AAB6-09FD1B68843B",
+      "name": "Rehlko Generator Connect",
+      "namespace": "jlslate",
+      "location": "https://raw.githubusercontent.com/jlslate/Rehlko-Generator-Connect/main/RehlkoConnectApp.groovy",
+      "required": true
+    }
+  ],
+  "drivers": [
+    {
+      "id": "69E5DC0B-7ECE-4D29-9997-35FFA082E251",
+      "name": "Rehlko Generator",
+      "namespace": "jlslate",
+      "location": "https://raw.githubusercontent.com/jlslate/Rehlko-Generator-Connect/main/RehlkoGeneratorDriver.groovy",
+      "required": true
+    }
+  ]
+}

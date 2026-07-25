@@ -26,7 +26,11 @@ confirmed API for remote start/stop or exercise scheduling.
 - On the Hubitat hub, select **Apps Code**
 - Select **+ Add app**, paste the copied text, and select **Save**
 
-Or install both via [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/).
+Or install via [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/):
+choose **Install** > **From a URL**, and paste
+`https://raw.githubusercontent.com/jlslate/Rehlko-Generator-Connect/main/packageManifest.json`
+(this package isn't in HPM's searchable list, so use the manifest URL directly
+rather than searching by name).
 
 ## Configure
 
